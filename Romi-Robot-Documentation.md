@@ -1,5 +1,7 @@
 # FRC Romi Robot Notes
 
+[Pololu parts order](https://github.com/techdiff4085/TrainingMaterials/blob/main/Pololu%20-%20Shopping%20Cart%20April%202021.pdf)
+
 Romi Hardware: https://docs.wpilib.org/en/stable/docs/romi-robot/hardware.html
 
 Programming the robot: https://docs.wpilib.org/en/stable/docs/romi-robot/programming-romi.html 
