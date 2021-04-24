@@ -1,0 +1,15 @@
+# FRC Romi Robot Notes
+
+Romi Hardware: https://docs.wpilib.org/en/stable/docs/romi-robot/hardware.html
+
+Programming the robot: https://docs.wpilib.org/en/stable/docs/romi-robot/programming-romi.html 
+
+Another useful website:  https://github.com/wpilibsuite/wpilib-ws-robot-romi
+
+Romi Examples: https://github.com/bb-frc-workshops/romi-examples/tree/main/romi-characterization
+
+Pololu Romi Robot Kit for FIRST: https://www.pololu.com/product/4022
+
+Pololu Romi Robot Kit Resources: https://www.pololu.com/product/4022/resources
+
+Pololu Romi Control Board User's Guide (Very Technical Material): https://www.pololu.com/docs/0J69
