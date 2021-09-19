@@ -15,3 +15,5 @@ Pololu Romi Robot Kit for FIRST: https://www.pololu.com/product/4022
 Pololu Romi Robot Kit Resources: https://www.pololu.com/product/4022/resources
 
 Pololu Romi Control Board User's Guide (Very Technical Material): https://www.pololu.com/docs/0J69
+
+Optional Programming Course:   https://github.com/czbeatty/FRC-Romi-Programming-Course
