@@ -4,3 +4,5 @@ Welcome to the Technical Difficulties 4085 Training Materials wiki!
 
 [Phoenix Tuner Documentation](https://github.com/techdiff4085/TrainingMaterials/wiki/Phoenix_Tuner_Notes.MD)
 
+[REV Blinkin Documentation](https://www.revrobotics.com/content/docs/REV-11-1105-UM.pdf) - This document contains the color codes to use. Just pass in the RoboRio SPARK value in the Spark.set command.
+
