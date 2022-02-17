@@ -6,3 +6,7 @@ Welcome to the Technical Difficulties 4085 Training Materials wiki!
 
 [REV Blinkin Documentation](https://www.revrobotics.com/content/docs/REV-11-1105-UM.pdf) - This document contains the color codes to use. Just pass in the RoboRio SPARK value in the Spark.set command. Here's the link to their website https://docs.revrobotics.com/docs/first-robotics-competition
 
+[RevRobotics Java API](https://docs.revrobotics.com/sparkmax/software-resources/spark-max-api-information#java-api)
+
+[CTRE Phoenix Libraries ](https://docs.ctre-phoenix.com/en/stable/ch05a_CppJava.html)
+
