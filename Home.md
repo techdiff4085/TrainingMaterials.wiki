@@ -10,3 +10,4 @@ Welcome to the Technical Difficulties 4085 Training Materials wiki!
 
 [CTRE Phoenix Libraries ](https://docs.ctre-phoenix.com/en/stable/ch05a_CppJava.html) In Visual Studio import vendor libraries
 
+Drive Station Requirements - Install FRC Game Tools and confirm with the programming team on which WPILIB version to install.  https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/offline-installation-preparations.html 
