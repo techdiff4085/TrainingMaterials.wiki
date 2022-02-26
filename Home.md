@@ -13,3 +13,5 @@ Welcome to the Technical Difficulties 4085 Training Materials wiki!
 Drive Station Requirements - Install FRC Game Tools and confirm with the programming team on which WPILIB version to install.  https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/offline-installation-preparations.html 
 
 navX documentation - https://pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java
+
+PID Overview - https://buildmedia.readthedocs.org/media/pdf/frc-pdr/latest/frc-pdr.pdf 
