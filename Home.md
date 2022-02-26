@@ -15,3 +15,5 @@ Drive Station Requirements - Install FRC Game Tools and confirm with the program
 navX documentation - https://pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java
 
 PID Overview - https://buildmedia.readthedocs.org/media/pdf/frc-pdr/latest/frc-pdr.pdf 
+
+Limelight documentation - https://docs.limelightvision.io/en/latest/getting_started.html#basic-programming
