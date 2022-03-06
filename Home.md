@@ -17,3 +17,5 @@ navX documentation - https://pdocs.kauailabs.com/navx-mxp/software/roborio-libra
 PID Overview - https://buildmedia.readthedocs.org/media/pdf/frc-pdr/latest/frc-pdr.pdf 
 
 Limelight 2 documentation - The local IP used to connect to the limelight can be found here: https://docs.limelightvision.io/en/latest/getting_started.html#basic-programming
+
+RoboRio documentation - https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-3/imaging-your-roborio.html 
