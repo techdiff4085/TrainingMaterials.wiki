@@ -21,3 +21,5 @@ Limelight 2 documentation - The local IP used to connect to the limelight can be
 RoboRio documentation - A USB cable from the roboRIO USB Device port to the PC is required for any updates. This requires a USB Type A male (standard PC end) to Type B male cable (square with 2 cut corners), most commonly found as a printer USB cable. - https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-3/imaging-your-roborio.html 
 
 FRC Field Management System documentation - https://wpilib.screenstepslive.com/s/fms/m/whitepaper/l/608744-fms-whitepaper 
+
+API Available to Obtain Metadata Collected During FRC Competitions - https://frc-events.firstinspires.org/services/API
