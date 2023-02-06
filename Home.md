@@ -24,4 +24,7 @@ FRC Field Management System documentation - https://wpilib.screenstepslive.com/s
 
 API Available to Obtain Metadata Collected During FRC Competitions - https://frc-events.firstinspires.org/services/API
 
+We can use Pathplanner or Pathweaver:
 Pathplanner documentation - https://www.chiefdelphi.com/t/introducing-pathplanner-2-0/397629 and https://github.com/mjansen4857/pathplanner/wiki
+
+Pathweaver documentation - https://docs.wpilib.org/en/stable/docs/software/pathplanning/pathweaver/introduction.html
