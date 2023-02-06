@@ -23,3 +23,5 @@ RoboRio documentation - A USB cable from the roboRIO USB Device port to the PC i
 FRC Field Management System documentation - https://wpilib.screenstepslive.com/s/fms/m/whitepaper/l/608744-fms-whitepaper 
 
 API Available to Obtain Metadata Collected During FRC Competitions - https://frc-events.firstinspires.org/services/API
+
+Pathplanner documentation - https://www.chiefdelphi.com/t/introducing-pathplanner-2-0/397629 and https://github.com/mjansen4857/pathplanner/wiki
