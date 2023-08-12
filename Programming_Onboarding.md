@@ -14,6 +14,6 @@ https://docs.wpilib.org/en/stable/docs/zero-to-robot/introduction.html
 
 Read all sections to gain an understanding of what's possible building an FRC robot. Retain this site as it is used almost daily during the build season.
 
-Note: We only use Java libraries
+Note: We only use Java libraries. We do not use Labview.
 
 
