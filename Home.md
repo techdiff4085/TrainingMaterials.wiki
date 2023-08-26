@@ -30,6 +30,6 @@ We can use Pathplanner or Pathweaver:
 
 Pathplanner documentation - https://www.chiefdelphi.com/t/introducing-pathplanner-2-0/397629 and https://github.com/mjansen4857/pathplanner/wiki
 
-Grip documentation - https://www.willhaley.com/blog/frc-grip/
-
 Pathweaver documentation - https://docs.wpilib.org/en/stable/docs/software/pathplanning/pathweaver/introduction.html
+
+Grip source code - https://github.com/WPIRoboticsProjects/GRIP
