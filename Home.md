@@ -32,4 +32,6 @@ Pathplanner documentation - https://www.chiefdelphi.com/t/introducing-pathplanne
 
 Pathweaver documentation - https://docs.wpilib.org/en/stable/docs/software/pathplanning/pathweaver/introduction.html
 
-Grip source code - https://github.com/WPIRoboticsProjects/GRIP
+Grip source code - Install the production release not a pre-release, those are still buggy - https://github.com/WPIRoboticsProjects/GRIP
+
+Using Grip with Kangaroo - https://docs.wpilib.org/en/stable/docs/software/vision-processing/grip/using-grip-with-a-kangaroo-computer.html
