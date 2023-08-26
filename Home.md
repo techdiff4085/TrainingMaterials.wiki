@@ -35,3 +35,5 @@ Pathweaver documentation - https://docs.wpilib.org/en/stable/docs/software/pathp
 Grip source code - Install the production release not a pre-release, those are still buggy - https://github.com/WPIRoboticsProjects/GRIP
 
 Using Grip with Kangaroo - https://docs.wpilib.org/en/stable/docs/software/vision-processing/grip/using-grip-with-a-kangaroo-computer.html
+
+Grip 'how to' -- it's old - not sure if it's still valid - https://github.com/wpilibsuite/frc-docs/blob/main/source/docs/software/vision-processing/grip/grip-plus-kangaroo.pdf
