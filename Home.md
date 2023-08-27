@@ -38,4 +38,6 @@ Using Grip with Kangaroo - https://docs.wpilib.org/en/stable/docs/software/visio
 
 Grip 'how to' -- it's old - not sure if it's still valid - https://github.com/wpilibsuite/frc-docs/blob/main/source/docs/software/vision-processing/grip/grip-plus-kangaroo.pdf
 
-Axon - machine learning models - https://docs.wpilib.org/en/2022/docs/software/wpilib-tools/axon/introduction.html
+Axon - machine learning models (No community support. Do not use. Libraries haven't been updated in 2 years.  - https://docs.wpilib.org/en/2022/docs/software/wpilib-tools/axon/introduction.html
+
+Limelight has neural network support now - check it out - https://docs.limelightvision.io/en/latest/neural_network_pipelines.html
