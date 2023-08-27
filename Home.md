@@ -40,4 +40,4 @@ Grip 'how to' -- it's old - not sure if it's still valid - https://github.com/wp
 
 Axon - machine learning models (No community support. Do not use. Libraries haven't been updated in 2 years.  - https://docs.wpilib.org/en/2022/docs/software/wpilib-tools/axon/introduction.html
 
-Limelight has neural network support now - check it out (requires Google Coral USB accelerator $80)- https://docs.limelightvision.io/en/latest/neural_network_pipelines.html
+Limelight has neural network support now - check it out (requires Google Coral USB accelerator $80 ) https://docs.limelightvision.io/en/latest/neural_network_pipelines.html
