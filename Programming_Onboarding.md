@@ -4,6 +4,14 @@
 A course that teaches programming using the Romi Robot is available via Thinkscape. Information on this course is available here:
 https://info.firstinspires.org/hubfs/Education_Resources/thinkscape/FRC/RomiProgramming/FRC-Thinkscape-Teacher-Instructions-21-22.pdf
 
+## Github - setting git username and email in CSV
+
+Open a terminal window in WPILIB Visual Studio Code
+
+Set your username: git config --global user.name "FIRST_NAME LAST_NAME"
+
+Set your email address: git config --global user.email "MY_NAME@example.com"
+
 ## Romi Programming
 Once Thinkscape training is complete, please follow this site for additional Romi programming:
 https://docs.wpilib.org/en/stable/docs/romi-robot/programming-romi.html
