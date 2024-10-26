@@ -1,8 +1,22 @@
-## Setup notes
+## Vision Processing overview
 
-For details on how to configure the raspberry pi, please start here. 
+Details on how vision processing works with a raspberry can be found here. Configuration information is also found here.  
 
 https://docs.wpilib.org/en/stable/docs/software/vision-processing/wpilibpi/index.html
+
+## Configuration
+
+Additional details can be found in the video on the wpilib doc site above. 
+
+Copy the wpilibpi image to the micro sd card
+
+Connect to the rapsberry pi and go to 'frcvision.local' in a browser. Go to vision settings and turn off 'client', this will force it to be used as a NetworkTable. The networktable servers should be roborio-4085-frc.local.
+
+Watch the video from wpilib for additional settings required for the raspberry pi. You can test python code in this console, too. 
+
+
+## Running code
+
 
 
 ## Robot wiring on Accidental
