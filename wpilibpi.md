@@ -17,7 +17,7 @@ Watch the video from wpilib for additional settings required for the raspberry p
 
 ## Running code
 
-:)
+:) No info yet
 
 ## Robot wiring on Accidental
 
