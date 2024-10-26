@@ -4,6 +4,10 @@
 
 ## Robot wiring on Accidental
 
+Connection diagram for the raspberry pi. 
+
+
+
 Raspberry Pi is connected to the ethernet switch.
 
 limelight is connected to the ethernet switch
