@@ -1,6 +1,9 @@
 ## Setup notes
 
-< will add soon >
+For details on how to configure the raspberry pi, please start here. 
+
+https://docs.wpilib.org/en/stable/docs/software/vision-processing/wpilibpi/index.html
+
 
 ## Robot wiring on Accidental
 
