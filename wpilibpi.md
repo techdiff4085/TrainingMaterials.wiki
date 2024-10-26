@@ -26,6 +26,11 @@ Connection diagram for the raspberry pi.
 ![raspberry pi connection diagram](https://github.com/techdiff4085/TrainingMaterials/blob/main/RaspberryPiOnAccidental.jpg)
 
 
+Susmitha's python code
+
+https://github.com/susmitaadhikari2006/GITHUB/blob/main/image.py
+
+
 
 
 
