@@ -19,6 +19,8 @@ Watch the video from wpilib for additional settings required for the raspberry p
 
 https://docs.wpilib.org/en/stable/docs/software/networktables/reading-array-values-published-by-networktables.html
 
+https://docs.wpilib.org/en/stable/docs/software/wpilib-tools/outlineviewer/index.html
+
 
 ## Running code
 
