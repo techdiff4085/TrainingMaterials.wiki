@@ -4,6 +4,8 @@ Details on how vision processing works with a raspberry can be found here. Confi
 
 https://docs.wpilib.org/en/stable/docs/software/vision-processing/wpilibpi/index.html
 
+
+
 ## Configuration
 
 Additional details can be found in the video on the wpilib doc site above. 
@@ -30,9 +32,13 @@ Transcription/translation of the network table in python to Java
 https://stackoverflow.com/questions/32591138/converting-python-networking-code-to-java
 
 
+
+
 ## Running code
 
 wpilibpi.local
+
+
 
 ## Robot wiring on Accidental
 
@@ -48,6 +54,8 @@ https://github.com/susmitaadhikari2006/GITHUB/blob/main/image.py
 Mr.Green's vision processing examples
 
 https://github.com/[coderjim-greene/frc-vision-2024](https://github.com/coderjim-greene/frc-vision-2024)
+
+
 
 ## New Things to work on
 
