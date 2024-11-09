@@ -34,7 +34,9 @@ Mr.Green's vision processing examples
 
 https://github.com/[coderjim-greene/frc-vision-2024](https://github.com/coderjim-greene/frc-vision-2024)
 
+## New Things to work on
 
+Camera issues: Work on getting a view from the camera
 
 
 
