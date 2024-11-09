@@ -17,9 +17,17 @@ Watch the video from wpilib for additional settings required for the raspberry p
 
 ## Network Table Information
 
+How to set up network table
+
 https://docs.wpilib.org/en/stable/docs/software/networktables/reading-array-values-published-by-networktables.html
 
+Probably where the network table can be found. 
+
 https://docs.wpilib.org/en/stable/docs/software/wpilib-tools/outlineviewer/index.html
+
+Transcription/translation of the network table in python to Java
+
+https://stackoverflow.com/questions/32591138/converting-python-networking-code-to-java
 
 
 ## Running code
