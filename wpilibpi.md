@@ -15,6 +15,10 @@ Connect to the rapsberry pi and go to 'frcvision.local' in a browser. Go to visi
 Watch the video from wpilib for additional settings required for the raspberry pi. You can test python code in this console, too. 
 
 
+## Network Tables
+https://docs.wpilib.org/en/stable/docs/software/networktables/reading-array-values-published-by-networktables.html
+
+
 ## Running code
 
 wpilibpi.local
