@@ -18,7 +18,8 @@ navX documentation - https://pdocs.kauailabs.com/navx-mxp/software/roborio-libra
 
 PID Overview - https://buildmedia.readthedocs.org/media/pdf/frc-pdr/latest/frc-pdr.pdf 
 
-Limelight 2 documentation - The local IP used to connect to the limelight can be found here: https://docs.limelightvision.io/en/latest/getting_started.html#basic-programming
+Limelight 2 documentation - The local IP used to connect to the limelight can be found here: 
+https://docs.limelightvision.io/docs/docs-limelight/getting-started/FRC/programming
 
 RoboRio documentation - A USB cable from the roboRIO USB Device port to the PC is required for any updates. This requires a USB Type A male (standard PC end) to Type B male cable (square with 2 cut corners), most commonly found as a printer USB cable. - https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-3/imaging-your-roborio.html 
 
