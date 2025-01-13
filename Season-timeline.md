@@ -9,7 +9,7 @@ During each build season, there are tasks repeated each year. This page is meant
 ## Season timeline
 This timeline starts the first full week after the Saturday kickoff and assumes the first competition isn't until Week 11.
 ### Week 1
-* Update laptops with 2025 software & libraries
+* Update laptops with 2025 software & libraries (including limelight OS)
 * Create new github repo
 * Create base swerve code and check into github
 * Participate in robot design sessions
