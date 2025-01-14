@@ -1,10 +1,10 @@
 ## Quick notes
 
-This is the schedule to give an idea on what to do during the on season when nothing is happening. You may change things if things need to be different.
+This is the schedule to give an idea on what to do during the on season when nothing is happening. You may change things if things need to be different. There will be days where we don't have plans, or it would be tough to make ideas. To the future Leads, Try to fit most things in the schedule. Try to occupy time from between 1H:30M to 2 hours minimum on mondays, tuesdays, thursdays. 
 
 Participate in robot design sessions. It will help to begin brainstorming the code structure. 
 
-Password for Romi has 2 Capital Letters
+Password for Romi has 2 Capital Letters.
 
 
 
@@ -31,12 +31,9 @@ Thursday:  If prototype design is Finished, make structure code. (Prepare theore
 Saturday: Finish prototype code to as far as you can. 
 
 
-## Week 3
+## Week 3 & 4
 
-
-
-## Week 4
-
+Ask subteams if they know about the motors that will be used. Also ask for any changes that will be made to the robot. Put these into code. 
 
 
 ## Week 5 
@@ -44,5 +41,10 @@ Saturday: Finish prototype code to as far as you can.
 
 
 ## Week 6
+
+
+
+## Week 7
+
 
 
