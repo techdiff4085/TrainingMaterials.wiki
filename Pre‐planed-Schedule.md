@@ -1,5 +1,7 @@
 ## Quick notes
 
+This is the schedule to give an idea on what to do during the on season when nothing is happening. You may change things if things need to be different.
+
 Participate in robot design sessions. It will help to begin brainstorming the code structure. 
 
 Password for Romi has 2 Capital Letters
@@ -14,20 +16,19 @@ Tuesday: Fix errors if the are any. Delete Code old code but keep necessary code
 
 Thursday: Copy swerve code and change things if you need to. 
 
-Saturday: Romi Training, Controller testing. 
+Saturday: Get people registered to the First website. Romi Training, Controller testing. Play around with LED's if the option for LED's is available. 
 
 
 
 ## Week 2
 
-Monday:
+Monday: If prototype design is Finished, make structure code. (Prepare theoretical buttons for driver and operator. Collaborate with team to figure out what subsystems we need.) If prototype is not finished, Plan LED's (for fun design). If no LED's are planned on the robot, Think about autonomous path. plan a route. 
 
-Tuesday:
+Tuesday:  If prototype design is Finished, make structure code. (Prepare theoretical buttons for driver and operator. Collaborate with team to figure out what subsystems we need.) If prototype is still not finished, talk with tactical to see if plans are good for auto. 
 
-Thursday: 
+Thursday:  If prototype design is Finished, make structure code. (Prepare theoretical buttons for driver and operator. Collaborate with team to figure out what subsystems we need.)
 
-Saturday:
-
+Saturday: Finish prototype code to as far as you can. 
 
 
 ## Week 3
