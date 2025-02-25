@@ -1,14 +1,14 @@
 # How to log properly and what to do with logs.
 
-## 1. All logging code will often be found in robotInit.
+## General Info
+
+1. All logging code will often be found in robotInit.
 
 There are many different types of logs, simple data logs straight from the roboRIO, CTRE logs for Phoenix motors, and even logs through [URCL](https://github.com/Mechanical-Advantage/URCL) for REV Robotics motors.
 
 All of the code initializing this logging will often be found in robotInit, unless otherwise put somewhere specific. This means, that on deploy, the robot will begin logging all of the data that you tell it to log in robotInit.
 
-## 2. How to properly obtain each type of log.
-
-### A. General Logs
+## A. General Logs
 
 This includes things like, robot position, voltage supplied to motors, joystick data, etc.
 
@@ -30,7 +30,7 @@ This includes things like, robot position, voltage supplied to motors, joystick 
 
 9. Done! Now you can view all the data in the log and use said information to improve your robot. Happy Logging!
 
-### B. CTRE Logs
+## B. CTRE Logs
 
 TBD
 
@@ -62,7 +62,7 @@ TBD
 
 14. Done! Now you can view all the data in the log and use said information to improve your robot. Happy Logging!
 
-### C. Rev Logs
+## C. Rev Logs
 
 ***
 
