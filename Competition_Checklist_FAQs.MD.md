@@ -21,7 +21,7 @@
 1. If there are issues with a match, ask programming if the error is known to be a driver issue or a programmatic issue. 
 2. Can programming team modify any code to make the match easier for the drive team?
 3. Remember, if you made coding changes, please deploy changes to the robot roborio. 
-4. 
+4. If the robot was jerking/sputtering during a match, then ask Jake to review the log data in the Drive Station log viewer for any AMP spikes. If any were found then: a) make sure the right battery was used 2) adjust the power consumption / motor speed of that command (programming can do this) 3) ask the drive team to not do whatever they did to trigger the AMP spike
 
 ## After matches for the day
 1. Programming team to take back to the hotel the laptop bag in case the drive team/ tactical team want to make slight modifications to the code or if they want to watch a match replay using AdvantageScope. 
