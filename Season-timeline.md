@@ -7,7 +7,10 @@ During each build season, there are tasks repeated each year. This page is meant
 * Inventory controllers (joysticks, xbox, arcade), laptops, romis & batteries.
 
 ## Season timeline
-This timeline starts the first full week after the Saturday kickoff and assumes the first competition isn't until Week 11.
+This timeline starts the first full week after the Saturday kickoff and assumes the first competition isn't until Week 10.
+
+Participate in robot design sessions. It will help to begin brainstorming the code structure.
+
 ### Week 1
 * Update laptops with updated software & libraries (including limelight OS)
 * Create new github repo
@@ -15,6 +18,7 @@ This timeline starts the first full week after the Saturday kickoff and assumes 
 * Participate in robot design sessions
 ### Week 2
 * Prototype any new code. This is new to the season or new to the team.
+* Participate in robot design sessions, when needed
 ### Week 3
 * Create class templates for Commands & Subsystems based on robot design
 * Work with tactical team to identify appropriate autonomous programs
