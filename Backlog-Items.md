@@ -27,3 +27,13 @@ Continue to review ways to use copilot in Visual Studio Code to assist in your c
 ## Request a test board with one or two motors. 
 
 This test board should be used to test updated libraries and new concepts. 
+
+## Outreach robot enhancements
+
+Continue to think of enhancements to our outreach robots (old competition robot or smaller Romi's). What else can we add? Think both mechanically or software enhancements. Add the items to this backlog list and talk to the team about prioritizing the items. Specific to the Romi's please remember we are down to 2. We started with 4. We don't know how long they will last, so take care of them. Eventually, we can replace them with XRPs. For outreach events, think of games or challenges you can do at the specific outreach. Think of space and floor space. Talk to the outreach team about spacing requirements. Don't forget older kids can modify the autonomous code. They tend to like it. 
+
+## Chief Delphi research 
+
+During the fall, start to watch Chief Delphi for updates to WPILIB libraries and other vendor libraries. You can also watch other topics, do any apply to us now or in the future? If there are any new ideas, then add them to the backlog for further research later. 
+
+During competition season, check Chief Delphi at least twice a week for updates from other teams. What did they learn about the challenge? Did they share any issues with released software libraries? Do any apply to us? This is a good forum for questions. The audience is world-wide. 
