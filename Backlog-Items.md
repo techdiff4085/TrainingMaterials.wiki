@@ -37,3 +37,7 @@ Continue to think of enhancements to our outreach robots (old competition robot 
 During the fall, start to watch Chief Delphi for updates to WPILIB libraries and other vendor libraries. You can also watch other topics, do any apply to us now or in the future? If there are any new ideas, then add them to the backlog for further research later. 
 
 During competition season, check Chief Delphi at least twice a week for updates from other teams. What did they learn about the challenge? Did they share any issues with released software libraries? Do any apply to us? This is a good forum for questions. The audience is world-wide. 
+
+## Object Recognition 
+
+Object recognition is functionality we played with in 2024. We added a raspberry pi to our robot and created the object recognition code in python that ran on the raspberry pi. It was a great learning experience for us. This functionality didn't add a lot of value the last two seasons so we didn't focus on it. When there is a test board or smaller swerve robot available again, then this should be a summer or fall project. Please research FRC provided ways to solve this and check Chief Delphi for additional context. 
