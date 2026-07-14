@@ -42,6 +42,9 @@ During competition season, check Chief Delphi at least twice a week for updates 
 
 Object recognition is functionality we played with in 2024. We added a raspberry pi to our robot and created the object recognition code in python that ran on the raspberry pi. It was a great learning experience for us. This functionality didn't add a lot of value the last two seasons so we didn't focus on it. When there is a test board or smaller swerve robot available again, then this should be a summer or fall project. Please research FRC provided ways to solve this and check Chief Delphi for additional context. 
 
+Training a model in a Limelight --   https://docs.limelightvision.io/docs/docs-limelight/pipeline-neural/training-your-own-detector
+
+
 ## Robot Simulation
 
 Research is required to understand all opportunities for robot simulation. This is a great place to start. https://docs.wpilib.org/en/stable/docs/software/wpilib-tools/robot-simulation/introduction.html 
